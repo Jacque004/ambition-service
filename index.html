@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="meta.title">Ambition-service - Multi-Services</title>
+    <meta name="description" content="Ambition-service, société multi-services basée à Brazzaville, spécialisée dans le BTP, transit maritime, savonnerie artisanale et location de véhicules. Expertise reconnue au Congo." data-lang="meta.description">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/jpeg" href="img/logo.jpg" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                <a href="#accueil" class="logo-container" aria-label="Ambition-service">
+                    <img src="img/logo.png" alt="Ambition-service" class="logo-img">
+                </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#accueil" class="nav-link active" data-lang="nav.home">Accueil</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#services" class="nav-link" data-lang="nav.services">Services <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#btp" data-lang="nav.btp">BTP & Construction</a></li>
+                            <li><a href="#transit" data-lang="nav.transit">Transit Maritime</a></li>
+                            <li><a href="#savonnerie" data-lang="nav.savonnerie">Savonnerie</a></li>
+                            <li><a href="#location" data-lang="nav.location">Location Véhicules</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#apropos" class="nav-link" data-lang="nav.about">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-lang="nav.contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <div class="language-selector">
+                            <button class="lang-btn active" data-lang="fr">FR</button>
+                            <button class="lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-left"> <br><br>
+                <h1>Ambition-service</h1>
+                <h2 data-lang="hero.subtitle">Excellence dans les Multi-Services</h2>
+                <p data-lang="hero.description">Société multi-services basée à Brazzaville, Ambition-service accompagne particuliers, entreprises et institutions dans leurs projets les plus ambitieux. Notre expertise s'étend au BTP, au transit maritime, à la savonnerie artisanale et à la location de véhicules.</p>
+                <div class="hero-buttons">
+                    <a href="#btp" class="btn btn-secondary" data-lang="hero.discover">Découvrir nos réalisations</a>
+                    <a href="#contact" class="btn btn-secondary" data-lang="hero.quote">Demander un devis</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-slider">
+                    <div class="slide active">
+                        <div class="slide-content">
+                            <i class="fas fa-hard-hat btp-icon"></i>
+                            <h3>BTP & Construction</h3>
+                            <p>Grands travaux et projets d'envergure</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <i class="fas fa-anchor"></i>
+                            <h3>Transit Maritime</h3>
+                            <p>Logistique et accompagnement</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <i class="fas fa-soap"></i>
+                            <h3>Savonnerie</h3>
+                            <p>Savons artisanaux de qualité</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="img/image0.jpeg" alt="Location Véhicules" class="slide-image">
+                            <h3>Location Véhicules</h3>
+                            <p>Fleet moderne et diversifiée</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="services" class="services-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang="services.title">Nos Pôles d'Activité</h2>
+                <p data-lang="services.subtitle">Découvrez l'étendue de nos compétences à travers nos quatre domaines d'expertise</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat btp-icon"></i>
+                    </div>
+                    <h3 data-lang="services.btp.title">BTP & Construction</h3>
+                    <p data-lang="services.btp.desc">Notre cœur de métier : grands travaux, construction neuve, rénovation et réhabilitation. Expertise reconnue dans tous les secteurs du bâtiment.</p>
+                    <a href="#btp" class="service-link" data-lang="services.learn_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-anchor"></i>
+                    </div>
+                    <h3 data-lang="services.transit.title">Transit Maritime</h3>
+                    <p data-lang="services.transit.desc">Services de transit, logistique et accompagnement pour vos opérations maritimes. Partenaire fiable pour vos importations et exportations.</p>
+                    <a href="#transit" class="service-link" data-lang="services.learn_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-soap"></i>
+                    </div>
+                    <h3 data-lang="services.savonnerie.title">Savonnerie</h3>
+                    <p data-lang="services.savonnerie.desc">Savons artisanaux de qualité supérieure, fabriqués selon des méthodes traditionnelles. Commandes en gros disponibles.</p>
+                    <a href="#savonnerie" class="service-link" data-lang="services.learn_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img src="img/image0.jpeg" alt="Location Véhicules" class="service-image">
+                    </div>
+                    <h3 data-lang="services.location.title">Location Véhicules</h3>
+                    <p data-lang="services.location.desc">Fleet moderne et diversifiée pour tous vos besoins de transport. Réservation en ligne simple et rapide.</p>
+                    <a href="#location" class="service-link" data-lang="services.learn_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BTP Section -->
+    <section id="btp" class="btp-section">
+        <div class="container">
+            <div class="btp-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="btp.title">BTP & Construction</h2>
+                    <p data-lang="btp.subtitle">Notre expertise au service de vos projets les plus ambitieux</p>
+                </div>
+                <div class="btp-content">
+                    <div class="btp-text">
+                        <h3 data-lang="btp.main_title">Grands Travaux & Projets d'Envergure</h3>
+                        <p data-lang="btp.description">Ambition-service s'impose comme un acteur majeur du BTP grâce à son expertise technique et sa capacité à mener des projets complexes. Nous intervenons sur tous types de chantiers :</p>
+                        <ul class="btp-list">
+                            <li data-lang="btp.list.item1">Construction neuve (résidentiel, commercial, industriel)</li>
+                            <li data-lang="btp.list.item2">Rénovation et réhabilitation</li>
+                            <li data-lang="btp.list.item3">Travaux publics et infrastructure</li>
+                            <li data-lang="btp.list.item4">Aménagement urbain</li>
+                            <li data-lang="btp.list.item5">Réhabilitation énergétique</li>
+                        </ul>
+                        <div class="btp-stats">
+                            <div class="stat">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label" data-lang="btp.employees">Employés qualifiés</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="btp-gallery">
+                        <div class="gallery-item large">
+                            <img src="img/image6.jpeg" alt="Construction Résidentielle" class="gallery-image" loading="lazy">
+                        </div>
+                        <div class="gallery-item large">
+                            <img src="img/image7.jpeg" alt="Travaux Publics" class="gallery-image" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transit Section -->
+    <section id="transit" class="transit-section">
+        <div class="container">
+            <div class="transit-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="transit.title">Transit Maritime</h2>
+                    <p data-lang="transit.subtitle">Votre partenaire logistique pour le commerce international</p>
+                </div>
+                <div class="transit-content">
+                    <div class="transit-services">
+                        <div class="service-item">
+                            <i class="fas fa-anchor"></i>
+                            <div class="service-content">
+                                <h3 data-lang="transit.port.title">Accompagnement Portuaire</h3>
+                                <p data-lang="transit.port.desc">Suivi complet de vos conteneurs depuis l'arrivée au port jusqu'à la livraison finale.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div class="service-content">
+                                <h3 data-lang="transit.admin.title">Démarches Administratives</h3>
+                                <p data-lang="transit.admin.desc">Gestion de tous les documents douaniers et réglementaires pour vos importations/exportations.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-warehouse"></i>
+                            <div class="service-content">
+                                <h3 data-lang="transit.storage.title">Stockage & Logistique</h3>
+                                <p data-lang="transit.storage.desc">Solutions de stockage temporaire et de redistribution pour optimiser votre chaîne logistique.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transit-cta">
+                        <h3 data-lang="transit.cta.title">Besoin d'un devis personnalisé ?</h3>
+                        <p data-lang="transit.cta.desc">Notre équipe d'experts vous accompagne dans vos projets de transit maritime.</p>
+                        <a href="#contact" class="btn btn-cta" data-lang="transit.cta.button">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Savonnerie Section -->
+    <section id="savonnerie" class="savonnerie-section">
+        <div class="container">
+            <div class="savonnerie-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="savonnerie.title">Savonnerie Artisanale</h2>
+                    <p data-lang="savonnerie.subtitle">Savons de qualité supérieure fabriqués selon des méthodes traditionnelles</p>
+                </div>
+                <div class="savonnerie-content">
+                    <div class="savonnerie-text">
+                        <h3 data-lang="savonnerie.main_title">L'Art du Savon Artisanal</h3>
+                        <p data-lang="savonnerie.description">Notre savonnerie perpétue les techniques ancestrales de fabrication de savons naturels. Chaque produit est soigneusement élaboré avec des ingrédients de première qualité.</p>
+                    </div>
+                    <div class="savonnerie-gallery">
+                        <div class="gallery-card">
+                            <img src="img/image5.jpeg" alt="Savon Artisanal" class="gallery-image" loading="lazy">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="img/image1.jpeg" alt="Savon Artisanal" class="gallery-image" loading="lazy">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="img/image2.jpeg" alt="Savon Artisanal" class="gallery-image" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section">
+        <div class="container">
+            <div class="location-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="location.title">Location de Véhicules</h2>
+                    <p data-lang="location.subtitle">Fleet moderne et diversifiée pour tous vos besoins de transport</p>
+                </div>
+                <div class="location-content">
+                    <div class="vehicle-panel">
+                        <div class="vehicle-display">
+                            <div class="vehicle-icon">
+                                <img src="img/image0.jpeg" alt="Location Véhicules" class="vehicle-image">
+                            </div>
+                            <h3 data-lang="location.vehicle_type">Type de véhicule</h3>
+                            <p data-lang="location.vehicle_desc">Description du véhicule</p>
+                        </div>
+                    </div>
+                    <div class="reservation-panel">
+                        <h3 data-lang="location.booking.title">Réservation en Ligne</h3>
+                        <div class="booking-steps">
+                            <div class="step active" data-step="1">
+                                <span class="step-number">1</span>
+                                <span class="step-label" data-lang="location.step.vehicle">Véhicule</span>
+                            </div>
+                            <div class="step" data-step="2">
+                                <span class="step-number">2</span>
+                                <span class="step-label" data-lang="location.step.date">Date</span>
+                            </div>
+                            <div class="step" data-step="3">
+                                <span class="step-number">3</span>
+                                <span class="step-label" data-lang="location.step.options">Options</span>
+                            </div>
+                            <div class="step" data-step="4">
+                                <span class="step-number">4</span>
+                                <span class="step-label" data-lang="location.step.confirmation">Confirmation</span>
+                            </div>
+                        </div>
+                        <form id="reservationForm">
+                            <div class="form-step active" data-step="1">
+                                <div class="form-group">
+                                    <label for="vehicleType" data-lang="location.form.vehicle_type">Type de véhicule</label>
+                                    <select id="vehicleType" required>
+                                        <option value="" data-lang="location.form.select_vehicle">Sélectionnez un véhicule</option>
+                                        <option value="light" data-price="35000" data-lang="location.form.light_vehicle">Véhicule léger - 35000 FCFA/jour</option>
+                                        <option value="utility" data-price="50000" data-lang="location.form.utility_vehicle">Véhicule utilitaire - 50000 FCFA/jour</option>
+                                        <option value="transport" data-price="120000" data-lang="location.form.transport_vehicle">Véhicule de transport - 120000 FCFA/jour</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-step" data-step="2">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="startDate" data-lang="location.form.start_date">Date de début</label>
+                                        <input type="date" id="startDate" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="endDate" data-lang="location.form.end_date">Date de fin</label>
+                                        <input type="date" id="endDate" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="startTime" data-lang="location.form.start_time">Heure de début</label>
+                                        <input type="time" id="startTime" value="09:00">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="endTime" data-lang="location.form.end_time">Heure de fin</label>
+                                        <input type="time" id="endTime" value="18:00">
+                                    </div>
+                                </div>
+                                <div class="duration-info">
+                                    <p><strong data-lang="location.form.duration">Durée :</strong> <span id="duration">-</span> <span data-lang="location.form.days">jour(s)</span></p>
+                                    <p><strong data-lang="location.form.total_price">Prix total estimé :</strong> <span id="totalPrice">-</span> FCFA</p>
+                                </div>
+                            </div>
+                            
+                            <div class="form-step" data-step="3">
+                                <div class="form-group">
+                                    <label data-lang="location.form.driver_required">Chauffeur requis</label>
+                                    <div class="radio-group">
+                                        <label class="radio-label">
+                                            <input type="radio" name="driver" value="no" checked>
+                                            <span data-lang="location.form.driver_no">Non (Conduite personnelle)</span>
+                                        </label>
+                                        <label class="radio-label">
+                                            <input type="radio" name="driver" value="yes">
+                                            <span data-lang="location.form.driver_yes">Oui</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pickupLocation" data-lang="location.form.pickup_location">Lieu de prise en charge</label>
+                                    <input type="text" id="pickupLocation" placeholder="226 Avenue G.G Félix Éboue, Centre ville, Brazzaville, Congo" data-lang="location.form.pickup_placeholder">
+                                </div>
+                            </div>
+                            
+                            <div class="form-step" data-step="4">
+                                <div class="form-group">
+                                    <label for="customerName" data-lang="location.form.customer_name">Nom complet</label>
+                                    <input type="text" id="customerName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customerEmail" data-lang="location.form.customer_email">Email</label>
+                                    <input type="email" id="customerEmail" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customerPhone" data-lang="location.form.customer_phone">Téléphone</label>
+                                    <input type="tel" id="customerPhone" required>
+                                </div>
+                                <div class="booking-summary">
+                                    <h4 data-lang="location.form.summary_title">Récapitulatif de la réservation</h4>
+                                    <div class="summary-details">
+                                        <p><strong data-lang="location.form.summary_vehicle">Véhicule :</strong> <span id="summaryVehicle">-</span></p>
+                                        <p><strong data-lang="location.form.summary_dates">Période :</strong> <span id="summaryDates">-</span></p>
+                                        <p><strong data-lang="location.form.summary_driver">Chauffeur :</strong> <span id="summaryDriver">-</span></p>
+                                        <p><strong data-lang="location.form.summary_total">Total :</strong> <span id="summaryTotal">-</span> FCFA</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-navigation">
+                                <button type="button" id="prevBtn" class="btn btn-primary" style="display: none;" data-lang="location.form.previous">Précédent</button>
+                                <button type="button" id="nextBtn" class="btn btn-primary" data-lang="location.form.next">Suivant</button>
+                                <button type="submit" id="submitBtn" class="btn btn-primary" style="display: none;" data-lang="location.form.confirm">Confirmer la réservation</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section id="apropos" class="about-section">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="about.title">À Propos de Ambition-service</h2>
+                    <p data-lang="about.subtitle">Une société multi-services basée à Brazzaville, un engagement vers l'excellence</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 data-lang="about.history.title">Notre Histoire</h3>
+                        <p data-lang="about.history.desc">Fondée il y a plus de 25 ans, Ambition-service a su évoluer et diversifier ses activités tout en conservant son engagement envers la qualité et l'excellence. De nos débuts dans le BTP, nous avons développé des compétences complémentaires qui font aujourd'hui notre force au Congo.</p>
+                        
+                        <h3 data-lang="about.vision.title">Notre Vision</h3>
+                        <p data-lang="about.vision.desc">Être le partenaire de référence pour tous vos besoins, de la construction à la logistique, en passant par les produits artisanaux et les services de transport. Une approche globale au service de votre réussite.</p>
+                        
+                        <h3 data-lang="about.target.title">Notre Cible</h3>
+                        <p data-lang="about.target.desc">Ambition-service s'adresse à une clientèle diversifiée : <strong>particuliers, entreprises et institutions</strong>. Nous adaptons nos services aux besoins spécifiques de chaque segment, offrant des solutions personnalisées et professionnelles.</p>
+                        
+                        <h3 data-lang="about.values.title">Nos Valeurs</h3>
+                        <ul class="values-list">
+                            <li><strong data-lang="about.values.excellence">Excellence :</strong> <span data-lang="about.values.excellence.desc">Nous visons la perfection dans chaque projet</span></li>
+                            <li><strong data-lang="about.values.innovation">Innovation :</strong> <span data-lang="about.values.innovation.desc">Nous adoptons les dernières technologies</span></li>
+                            <li><strong data-lang="about.values.integrity">Intégrité :</strong> <span data-lang="about.values.integrity.desc">Transparence et honnêteté dans nos relations</span></li>
+                            <li><strong data-lang="about.values.commitment">Engagement :</strong> <span data-lang="about.values.commitment.desc">Respect des délais et des engagements</span></li>
+                        </ul>
+                        
+                        <h3 data-lang="about.leader.title">Notre Dirigeant</h3>
+                        <div class="leader-info">
+                            <p><strong data-lang="about.leader.name">Jacques Philippe Loemba</strong></p>
+                            <p data-lang="about.leader.desc">Dirigeant de Ambition-service, Jacques Philippe Loemba apporte son expertise et sa vision stratégique pour développer les activités multi-services de la société. Son leadership garantit l'excellence et l'innovation dans tous nos projets.</p>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-users"></i>
+                            <h3>50+</h3>
+                            <p data-lang="about.stats.employees">Employés qualifiés</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-star"></i>
+                            <h3>98%</h3>
+                            <p data-lang="about.stats.satisfied">Clients satisfaits</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="section-header">
+                    <h2 data-lang="contact.title">Contactez-Nous</h2>
+                    <p data-lang="contact.subtitle">Notre équipe est à votre disposition pour répondre à toutes vos questions</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3 data-lang="contact.address.title">Adresse</h3>
+                                <p data-lang="contact.address.desc">226 Avenue G.G Félix Éboue<br>Centre ville, Brazzaville, Congo</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3 data-lang="contact.phone.title">Téléphone</h3>
+                                <p data-lang="contact.phone.desc">+242 XX XX XX XX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3 data-lang="contact.email.title">Email</h3>
+                                <p data-lang="contact.email.desc">jacquesloemba@outlook.fr</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3 data-lang="contact.hours.title">Horaires</h3>
+                                <p data-lang="contact.hours.desc">
+                                    Lun - Ven: 8h00 - 18h00
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3 data-lang="contact.form.title">Demandez un devis</h3>
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName" data-lang="contact.form.first_name">Prénom</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName" data-lang="contact.form.last_name">Nom</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-lang="contact.form.email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-lang="contact.form.phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service" data-lang="contact.form.service">Service concerné</label>
+                                <select id="service" name="service" required>
+                                    <option value="" data-lang="contact.form.select_service">Sélectionnez un service</option>
+                                    <option value="btp" data-lang="nav.btp">BTP & Construction</option>
+                                    <option value="transit" data-lang="nav.transit">Transit Maritime</option>
+                                    <option value="savonnerie" data-lang="nav.savonnerie">Savonnerie</option>
+                                    <option value="location" data-lang="nav.location">Location de Véhicules</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-lang="contact.form.message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary" data-lang="contact.form.submit">Envoyer la demande</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ambition-service</h3>
+                    <p data-lang="footer.description">Ambition-service basée à Brazzaville, spécialisée dans le BTP, le transit maritime, la savonnerie artisanale et la location de véhicules.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-lang="footer.services.title">Services</h4>
+                    <ul>
+                        <li><a href="#btp" data-lang="nav.btp">BTP & Construction</a></li>
+                        <li><a href="#transit" data-lang="nav.transit">Transit Maritime</a></li>
+                        <li><a href="#savonnerie" data-lang="nav.savonnerie">Savonnerie</a></li>
+                        <li><a href="#location" data-lang="nav.location">Location Véhicules</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-lang="footer.links.title">Liens utiles</h4>
+                    <ul>
+                        <li><a href="#accueil" data-lang="nav.home">Accueil</a></li>
+                        <li><a href="#services" data-lang="nav.services">Services</a></li>
+                        <li><a href="#apropos" data-lang="nav.about">À propos</a></li>
+                        <li><a href="#contact" data-lang="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-lang="footer.contact.title">Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 226 Avenue G.G Félix Éboue<br>Centre ville, Brazzaville, Congo</p>
+                    <p><i class="fas fa-envelope"></i> jacquesloemba@outlook.fr</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang="footer.copyright">&copy; 2025 Ambition-service. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Indicateur de progression de scroll -->
+    <div class="scroll-indicator">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
